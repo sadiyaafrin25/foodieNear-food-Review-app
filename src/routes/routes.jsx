@@ -5,6 +5,9 @@ import { RouterProvider } from "react-router/dom";
 import MainLayout from "../Layouts/MainLayouts/MainLayout";
 import Home from "../Pages/Home/Home";
 import LatestReviews from "../Components/LatestReviews/LatestReviews";
+import Login from "../Auth/Login";
+import Registration from "../Auth/Registration";
+
 
 export const router = createBrowserRouter([
   {
@@ -17,9 +20,13 @@ export const router = createBrowserRouter([
             loader:()=> fetch("http://localhost:3000/foods")
         },
         {
-            path:"/",
-            element:<LatestReviews></LatestReviews> ,
+            path:"/auth/login",
+            element:<Login></Login>,
         },
-    ]
-  },
+      ]
+    },
+    {
+        path:"/auth/registration",
+        element:<Registration></Registration> ,
+    },
 ]);
