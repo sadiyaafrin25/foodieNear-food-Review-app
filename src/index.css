@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+@import "tailwindcss";
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #F5550C;
+  --color-accent: #311102;
+  --color-base-300: #6E584D;
+}
+
+* {
+    font-family: "Lora", serif;
+}
+
+
